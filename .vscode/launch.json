@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "DiscussionServiceApplication",
+            "request": "launch",
+            "mainClass": "com.project.discussion.DiscussionServiceApplication",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-LoginMakingMasterApplication<login-making-master>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.login_making_master.LoginMakingMasterApplication",
+            "projectName": "login-making-master",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

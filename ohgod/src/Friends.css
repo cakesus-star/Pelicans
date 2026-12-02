@@ -1,0 +1,62 @@
+@import url('https://googleapis.com');
+.FriendsHead{
+    background-image: url(./components/menu/Head.png);
+    width: 100%;
+    height: 278px;
+    margin-top: 50px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+.backFriend {
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    margin: 0;
+    min-height: 100vh;
+}
+.Friend-List {
+    font-family: 'Anonymous Pro', monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    padding-top: 0;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 40px;
+    z-index: 30;
+}
+.FriendTitle {
+    color: #4a7bc0;
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    align-self: center;
+}
+.FriendList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+.FriendsItem {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 10px;
+}
+.FriendsAvatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-image: url('./components/menu/UserAva.png');
+    background-size: cover;
+    background-position: center;
+    flex-shrink: 0;
+}
+.FriendsName {
+    font-size: 22px;
+    color: #333;
+}

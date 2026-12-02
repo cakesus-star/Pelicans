@@ -1,0 +1,150 @@
+@import url('https://googleapis.com');
+.menu-container {
+  position: fixed;
+  top: 40px;
+  left: 0px;
+  display: inline-block;
+  z-index: 10;
+}
+.line {
+  position: absolute;
+  top: 0;
+  left: 100;
+  width: 30px;
+  height: 250px;
+  background-color: #ffffff;
+  border-right: 2px solid #1D509F;
+  border-bottom-right-radius: 20px;
+  border-bottom: 2px solid #1D509F;
+  visibility: visible;
+}
+.line.unvis {
+  visibility: hidden;
+}
+.WaveButton {
+  right: -60px;
+  position: absolute;
+  top: 70px;
+  z-index: 10;
+  background-image: url('./waveBall.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-color: transparent;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  width: 50px; 
+  height: 50px;
+  display: flex;
+  opacity: 1;
+  transform: translateX(-320px);
+}
+.WaveButton.open {
+  transform: translateX(-36px);
+}
+.side-menu {
+  position: relative;
+  top: 0;
+  left: 0;
+  height: 210px;
+  width: 280px;
+  background-color: #ffffff;
+  border-bottom: 2px solid #1D509F;
+  border-right: 2px solid #1D509F;
+  border-bottom-right-radius: 20px;
+  padding: 20px;
+  transform: translateX(-20px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+  z-index: 5;
+  visibility: hidden;
+  opacity: 0;
+}
+.side-menu.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.menu-item {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  font-weight: 300px;
+  gap: 15px;
+  font-family: 'Anonymous Pro', monospace;
+  padding: 10px 15px;
+  border-radius: 50px;
+  cursor: pointer;
+  color: #000000;
+  font-size: 17px;
+  transition: background-color 0.2s;
+  line-height: 1.2;
+}
+
+.menu-item:hover {
+  background-color: #f0f8fb;
+}
+
+.menu-item.active {
+  background-color: #AADAF0;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px !important;
+  height: 35px !important;
+  border: none;
+  flex-shrink: 0;
+}
+.groups-title {
+  font-size: 17px;
+  color: #000000;
+  font-family: 'Anonymous Pro', monospace;
+  margin: 20px 0px 10px 15px;
+  text-align: center;
+}
+.groupBut {
+  font-family: 'Anonymous Pro', monospace;
+  font-size: 17px;
+  font-weight: 300;
+  align-items: center;
+  justify-content: start;
+  color: black !important;
+  padding-left: 63px;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  width: 280px;
+  height:55px;
+  background-color: transparent;
+  box-sizing: border-box;
+  display: flex;
+}
+.iconPen {
+  left:35px;
+  background-repeat: no-repeat;
+  width: 30px !important;
+  height: 30px !important;
+  position: absolute;
+  border: none;
+  background-size: contain;
+  background-position: center;
+  background-image: url(./Pencil.png);
+  pointer-events: none;
+}
+.groupBut:hover{
+  background-color: #f0f8fb;
+}
+.groupBut.active{
+  background-color: #AADAF0;
+}
