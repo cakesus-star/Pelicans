@@ -2,6 +2,7 @@ import Constanta from "./components/mem";
 import DropMenu from "./components/menu/SideMenu";
 import FriendBack from "./FriendBackend";
 import Layout from "./Layot";
+import "./Friends.css";
 const GroupListsUser = () => {
     return (
         <Layout background={<FriendBack/>}>

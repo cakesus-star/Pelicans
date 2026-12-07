@@ -10,6 +10,7 @@ import com.project.discussion.entity.Invitation;
 import com.project.discussion.service.DiscussionMemberService;
 import com.project.discussion.service.DiscussionService;
 import com.project.discussion.service.InvitationService;
+import com.project.discussion.repository.DiscussionRepository;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
@@ -27,17 +28,23 @@ public class DiscussionController {
     private final DiscussionService discussionService;
     private final DiscussionMemberService memberService;
     private final InvitationService invitationService;
+    private final DiscussionRepository discussionRepository;
 
     public DiscussionController(DiscussionService discussionService,
             DiscussionMemberService memberService,
-            InvitationService invitationService) {
+            InvitationService invitationService,
+            DiscussionRepository discussionRepository) {
         this.discussionService = discussionService;
         this.memberService = memberService;
         this.invitationService = invitationService;
+        this.discussionRepository = discussionRepository;
     }
 
     @PostMapping
-    public ResponseEntity<Discussions> createDiscussion(@Valid @RequestBody CreateDiscussionRequest request) {
+    public ResponseEntity<?> createDiscussion(@Valid @RequestBody CreateDiscussionRequest request) {
+        if (discussionRepository.existsByTitleIgnoreCase(request.getTitle())) {
+            return ResponseEntity.badRequest().body(Map.of("message", "Группа уже существует"));
+        }
         Discussions created = discussionService.createDiscussion(request);
         return ResponseEntity.created(URI.create("/api/discussions/" + created.getId()))
                 .body(created);

@@ -110,7 +110,9 @@ export default function CreateGroup({ onClose }) {
             style={{height: '140px', resize: 'none'}}
             rows={3}/>
         </label>
-        {error && <div className='error'>{error}</div>}
+        <div className="error-container">
+        {error && <span>{error}</span>}
+        </div>
         <div className='activate'>
           <button type="button" onClick={onClose} className='buttobs' disabled={loading}>
             Отмена

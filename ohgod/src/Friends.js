@@ -11,24 +11,7 @@ const Friends = () => {
             <div className="FriendsHead"/>
             <div className="Friend-List">
                 <h2 className="FriendTitle">Список друзей</h2>
-
-                <div className="FriendList">
-                    {[
-                        { id: 1, name: "Вася Пупкин" },
-                        { id: 2, name: "Вася Пупкин" },
-                        { id: 3, name: "Вася Пупкин" },
-                        { id: 4, name: "Вася Пупкин" },
-                        { id: 5, name: "Вася Пупкин" },
-                        { id: 6, name: "Вася Пупкин" },
-                        { id: 7, name: "Вася Пупкин" },
-                        { id: 8, name: "Вася Пупкин" },
-                    ].map((friend) => (
-                        <div className="FriendsItem" key={friend.id}>
-                            <div className="FriendsAvatar"></div>
-                            <span className="FriensdName">{friend.name}</span>
-                        </div>
-                    ))}
-                </div>
+                <h2 className="FriendTitle" style={{fontSize: '17px'}}>Здесь пока пусто...</h2>
                 </div>
         </Layout>
     )

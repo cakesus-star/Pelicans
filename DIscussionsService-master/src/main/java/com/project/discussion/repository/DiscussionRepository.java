@@ -14,6 +14,7 @@ public interface DiscussionRepository extends JpaRepository<Discussions, Long> {
 
     // Найти обсуждения по части заголовка
     List<Discussions> findByTitleContainingIgnoreCase(String titlePart);
+    boolean existsByTitleIgnoreCase(String title);
 
     // Найти все обсуждения конкретного автора (creator_id)
     List<Discussions> findByCreatorId(Long creatorId);

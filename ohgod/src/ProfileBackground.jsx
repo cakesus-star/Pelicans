@@ -13,20 +13,10 @@ const ProfileBack = () => {
             <div className="ProfileHeader"/>
             <div className="Friend-ListProf">
                 <h2 className="FriendsTitle">Список друзей</h2>
-
                 <div className="FriendsList">
-                    {[
-                        { id: 1, name: "Вася Пупкин" },
-                        { id: 2, name: "Вася Пупкин" },
-                        { id: 3, name: "Вася Пупкин" },
-                        { id: 4, name: "Вася Пупкин" }
-                    ].map((friend) => (
-                        <div className="FriendItem" key={friend.id}>
-                            <div className="FriendAvatar"></div>
-                            <span className="FriendName">{friend.name}</span>
-                        </div>
-                    ))}
+                    <h2 className="FriendsTitle" style={{fontSize: '15px'}}>Здесь пока пусто...</h2>
                 </div>
+                {/*
                 <button className="FriendsDots"
                 type='button'
                 onClick={friendHandler}>
@@ -34,6 +24,7 @@ const ProfileBack = () => {
                     <span></span>
                     <span></span>
                 </button>
+                */}
             </div>
             <div className="Group-ListProf">
                 <h2 className="FriendsTitle">Список групп</h2>

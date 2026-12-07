@@ -45,22 +45,23 @@ const Profile = () => {
     }
     return (
         <div>
-            <ProfileBack/>
+            <ProfileBack />
             <Constanta />
             <DropMenu />
             <div className="ProfileInfo">
                 <div className="ProfileAva" />
                 <div className="UserNames">{userData.fullname}</div>
-                <textarea readOnly className="Info-Big" value={userData.description}/>
+                <textarea readOnly className="Info-Big" value={userData.description} />
             </div>
             {!isMyProfile && (
-            <button
-            type='button'
-            className="FriendButton">
-                Отправить заявку в друзья
-            </button>)}
-            
-            </div>
+                <button
+                    type='button'
+                    className="FriendButton"
+                    onClick={() => alert("Функция пока недоступна")}>
+                    Отправить заявку в друзья
+                </button>)}
+
+        </div>
     )
 }
 

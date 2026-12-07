@@ -226,7 +226,7 @@ const Login = () => {
                 <form style={{ display: 'flex', flexDirection: 'column', width: '100%', height: '100%', alignItems: 'center' }}>
                     <h1>Pelicans</h1>
                     <div className="input-group">
-                        {(EmailDitry && EmailError) && <div className="error-text">{EmailError}</div>}
+                        {(EmailDitry && EmailError) && <div className="error-textt">{EmailError}</div>}
                     </div>
                     <MyInputMain
                         onChange={e => emailHandler(e)}
@@ -237,7 +237,7 @@ const Login = () => {
                         placeholder='Email'
                     />
                     <div className="input-group">
-                        {(PasswordDirty && PasswordError) && <div className="error-text">{PasswordError}</div>}
+                        {(PasswordDirty && PasswordError) && <div className="error-textt">{PasswordError}</div>}
                     </div>
                     <MyInputMain style={{ position: 'relative', paddingRight: '50px' }}
                         onChange={e => passwordHandler(e)}
@@ -271,7 +271,7 @@ const Login = () => {
                 <form style={{ display: 'flex', flexDirection: 'column', width: '100%', height: '100%', alignItems: 'center' }}>
                     <h1 style={{ marginBottom: '20px' }}>Pelicans</h1>
                     <div className="input-group">
-                        {(newEmailDirty && newEmailError) && <div className="error-text">{newEmailError}</div>}
+                        {(newEmailDirty && newEmailError) && <div className="error-textt">{newEmailError}</div>}
                     </div>
                     <MyInputMain
                         onChange={e => newemailHandler(e)}
@@ -281,7 +281,7 @@ const Login = () => {
                         type='text'
                         placeholder='Email' />
                     <div className="input-group">
-                        {(newPasswordDirty && newPasswordError) && <div className="error-text">{newPasswordError}</div>}
+                        {(newPasswordDirty && newPasswordError) && <div className="error-textt">{newPasswordError}</div>}
                     </div>
                     <MyInputMain style={{ position: 'relative', paddingRight: '50px' }}
                         onChange={e => newPasswordHandler(e)}
@@ -317,7 +317,7 @@ const Login = () => {
                 <form style={{ display: 'flex', flexDirection: 'column', width: '100%', height: '100%', alignItems: 'center' }} key={Step} autoComplete="off">
                     <h1 style={{ marginBottom: '20px' }}>Pelicans</h1>
                     <div className="input-group">
-                        {(DirtyFull && ErrorFull) && <div className="error-text">{ErrorFull}</div>}
+                        {(DirtyFull && ErrorFull) && <div className="error-textt">{ErrorFull}</div>}
                     </div>
                     <MyInputMain
                         onChange={e => nickHandler(e)}
@@ -327,7 +327,7 @@ const Login = () => {
                         type="text"
                         placeholder="Введите Имя и Фамилию" />
                     <div className="input-group">
-                        {(DirtyDiscript && ErrorDis) && <div className="error-text">{ErrorDis}</div>}
+                        {(DirtyDiscript && ErrorDis) && <div className="error-textt">{ErrorDis}</div>}
                     </div>
                     <DescInput
                         onChange={e => DescriptHandler(e)}

@@ -31,3 +31,33 @@
     right: 20px;
     background-image: url("./menu/SearchIcon.png");
 }
+.error-text{
+    position: absolute;
+    top: 45px; 
+    left: 20px;
+    color: #F8A28D;
+    font-size: 15px;
+    font-family: 'Anonymous Pro', monospace;
+    white-space: nowrap;
+    font-weight: 500;
+}
+.listings{
+    position: absolute;
+    top: 45px;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #1D509F;
+    border-radius: 5px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+}
+.textstyle{
+    font-family: 'Anonymous Pro', monospace;
+    font-weight: 400;
+    color:#000000;
+}

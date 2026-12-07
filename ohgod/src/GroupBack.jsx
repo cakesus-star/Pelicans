@@ -2,10 +2,7 @@ import "./GroupBack.css";
 
 const GroupBack = () => {
     return (
-        <div className="GroupHeadContain">
-            <div className="HeaderGroup" />
-            <div className="MainAva" />
-        </div>
+        <div className="Group-Back"></div>
     )
 }
 export default GroupBack;
